@@ -71,6 +71,16 @@ And generates a bouncing scale factor plot showing cosmic time (billions of year
 - **Universe inside a black hole** — L. Smolin (1992), *Did the Universe Evolve?*, Class. Quantum Grav. 9, 173
 - **Bouncing cosmology** — R. Brandenberger & P. Peter (2017), *Bouncing Cosmologies: Progress and Problems*, Found. Phys. 47, 797
 
+## Writing standard
+
+Text in this repository follows US English and month-first dates
+([ADR-007](https://github.com/PSadasivam/deep-space-portal/blob/main/docs/us-english-adr.md)). Code
+identifiers, quotations and cited titles keep their original spelling. Check new text with:
+
+```powershell
+python scripts\check_us_english.py
+```
+
 ## License & Attribution
 
 **Developer**: Prabhu Sadasivam
